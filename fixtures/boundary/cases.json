@@ -32,6 +32,22 @@
     }
   },
   {
+    "id": "id-65535",
+    "note": "id 65535 (3-byte varint max)",
+    "rules": [
+      "fields-compact-encoding"
+    ],
+    "input": {
+      "value": {
+        "type": 1,
+        "id": 65535,
+        "command": 0,
+        "stream": 0,
+        "data": null
+      }
+    }
+  },
+  {
     "id": "id-65536",
     "note": "id 65536 (varint widens to 5 bytes)",
     "rules": [
@@ -41,6 +57,22 @@
       "value": {
         "type": 1,
         "id": 65536,
+        "command": 0,
+        "stream": 0,
+        "data": null
+      }
+    }
+  },
+  {
+    "id": "id-4294967295",
+    "note": "id 4294967295 (5-byte varint max)",
+    "rules": [
+      "fields-compact-encoding"
+    ],
+    "input": {
+      "value": {
+        "type": 1,
+        "id": 4294967295,
         "command": 0,
         "stream": 0,
         "data": null

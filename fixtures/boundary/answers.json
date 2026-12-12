@@ -19,11 +19,31 @@
       "data": ""
     }
   },
+  "id-65535": {
+    "hex": "0700000001fdffff000000",
+    "decodes": {
+      "type": 1,
+      "id": 65535,
+      "command": 0,
+      "stream": 0,
+      "data": ""
+    }
+  },
   "id-65536": {
     "hex": "0900000001fe00000100000000",
     "decodes": {
       "type": 1,
       "id": 65536,
+      "command": 0,
+      "stream": 0,
+      "data": ""
+    }
+  },
+  "id-4294967295": {
+    "hex": "0900000001feffffffff000000",
+    "decodes": {
+      "type": 1,
+      "id": 4294967295,
       "command": 0,
       "stream": 0,
       "data": ""
